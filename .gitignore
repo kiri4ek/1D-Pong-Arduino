@@ -1,0 +1,42 @@
+# ---- PlatformIO ----
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# ---- Build artifacts ----
+build/
+dist/
+out/
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.bin
+*.elf
+*.map
+*.hex
+
+# ---- Logs / temp ----
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- IDE / Editor ----
+.idea/
+.vscode/
+*.code-workspace
+
+# ---- Arduino IDE artifacts ----
+*.ino.cpp
+*.ino.cpp.d
